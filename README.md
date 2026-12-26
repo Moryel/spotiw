@@ -11,22 +11,21 @@ a draggable progress bar and an animated sound bar that takes its colors from th
 
 > Spotiw 2.0 is a standalone menu bar app. **Pock is no longer needed.**
 
-## Why it changed
+## Why it isn't a Pock widget anymore
 
-Spotiw started as a widget for [Pock](https://github.com/pock/pock). That meant installing
-and running a second app just to get one widget, depending on PockKit, and living inside
-Pock's widget slot with little room to grow. A review of the 1.0 code also turned up
-problems that were worth fixing at the same time:
+Spotiw started as a widget for [Pock](https://github.com/pock/pock), so you had to install
+and run a second app just to get one widget, and it only had Pock's small slot to draw in.
+The 1.0 code also had some problems I wanted to fix:
 
-- **Wrong album art.** The widget grabbed the first image it found in Spotify's cache folder,
+- Wrong album art. The widget grabbed the first image it found in Spotify's cache folder,
   which was often not the cover of the song that was playing.
-- **Restarting titles.** Long track names jumped back to the start every 5 seconds.
-- **Heavy polling.** Every 5 seconds it started 2–3 `osascript` processes (one asking
+- Long track names jumped back to the start every 5 seconds.
+- Every 5 seconds it started 2–3 `osascript` processes (one asking
   System Events for the full process list) and wrote temporary script files that were never deleted.
-- **Buttons opening Spotify.** A tap anywhere on the widget, including the playback buttons,
+- A tap anywhere on the widget, including the playback buttons,
   also brought Spotify to the front.
 
-Spotiw 2.0 talks to the Touch Bar directly, the same way Pock does, and fixes all of the above.
+2.0 talks to the Touch Bar directly, the same way Pock does, and none of these happen anymore.
 
 ## What's new in 2.0
 
@@ -48,7 +47,7 @@ Spotiw 2.0 talks to the Touch Bar directly, the same way Pock does, and fixes al
 
 ![Playing](images/playing.png)
 
-**Paused** — title dims, sound bar rests
+**Paused** (title dims, sound bar rests)
 
 ![Paused](images/paused.png)
 
@@ -94,7 +93,8 @@ Open them from the music note in the menu bar → **Settings…**
 ## Download
 
 **[⬇ Download Spotiw.zip](https://github.com/Moryel/spotiw/releases/latest/download/Spotiw.zip)**
-— works on every MacBook Pro with a Touch Bar (Intel 2016–2020 and Apple Silicon M1/M2),
+
+Works on every MacBook Pro with a Touch Bar (Intel 2016–2020 and Apple Silicon M1/M2),
 macOS 12 Monterey or later, with the Spotify desktop app.
 
 1. Unzip it and drag **Spotiw.app** into **Applications**.

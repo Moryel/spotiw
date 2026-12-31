@@ -9,7 +9,7 @@ a draggable progress bar and an animated sound bar that takes its colors from th
 
 **[⬇ Download the latest version](https://github.com/Moryel/spotiw/releases/latest/download/Spotiw.zip)** · Intel and Apple Silicon · macOS 12+
 
-💬 [Join the community on Discord](https://discord.gg/fpPaKMakrS)
+💬 [Join the community on Discord](https://discord.gg/6EbyyRP4E6)
 
 > Spotiw 2.0 is a standalone menu bar app. **Pock is no longer needed.**
 
